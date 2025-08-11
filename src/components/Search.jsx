@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import YouTube from "react-youtube";
-import vader from "vader-sentiment"; // AI mood detection
+import vader from "vader-sentiment"; // mood detection
 
 export default function SearchPage() {
   const [query, setQuery] = useState("");
@@ -26,7 +26,7 @@ export default function SearchPage() {
   };
 
   const handleSearch = async () => {
-    const API_KEY = "AIzaSyAD6vG8VC8ztPCGnO6Ows29FyR6uQ_ysBc"; // apna API key daalo yahaan
+    const API_KEY = "@AIzaSyAD6vG8VC8ztPCGnO6Ows29FyR6uQ_ysBc"; 
 
     let searchQuery = query.trim().toLowerCase();
 
@@ -56,7 +56,7 @@ export default function SearchPage() {
 
   return (
     <div className="flex-1 p-6">
-      <h2 className="text-xl font-semibold text-white">🎵 AI Mood-Based & Bollywood Song Search</h2>
+      <h2 className="text-xl font-semibold text-white">🎵 Mood-Based &  Song Search</h2>
       <input
         type="text"
         value={query}
@@ -86,7 +86,7 @@ export default function SearchPage() {
             onClick={() => setCurrentVideo(song.id.videoId)}
           >
             <img
-              src={song.snippet.thumbnails.medium.url}
+              src={song.snippet.thumbnails.medium.url}   
               alt={song.snippet.title}
               className="w-full rounded-md mb-4"
             />

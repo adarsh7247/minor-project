@@ -8,7 +8,7 @@ export default function MusicPlayer({ videoId }) {
     if (videoId) {
       setUrl(`https://www.youtube.com/embed/${videoId}?autoplay=1`);
     }
-  }, [videoId]); // 🔥 जब भी नया वीडियो ID आएगा, URL अपडेट होगा
+  }, [videoId]);
 
   return (
     <div className="mt-4">

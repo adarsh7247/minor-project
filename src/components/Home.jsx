@@ -6,8 +6,8 @@ export default function HomePage() {
 
   useEffect(() => {
     const fetchTrendingSongs = async () => {
-      const apiKey = "AIzaSyAD6vG8VC8ztPCGnO6Ows29FyR6uQ_ysBc" // अपना API key यहां डालें
-      const regionCode = "IN";  // इंडिया के ट्रेंडिंग गाने
+      const apiKey = "#AIzaSyAD6vG8VC8ztPCGnO6Ows29FyR6uQ_ysBc";
+      const regionCode = "IN";
       const url = `https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics&chart=mostPopular&regionCode=${regionCode}&videoCategoryId=10&maxResults=15&key=${apiKey}`;
 
       try {
@@ -24,7 +24,9 @@ export default function HomePage() {
 
   return (
     <div className=" flex-1 p-6">
-      <h2 className="text-xl font-semibold text-white">🎵 Trending Bollywood Songs</h2>
+      <h2 className="text-xl font-semibold text-white">
+        🎵 Trending Bollywood Songs
+      </h2>
 
       {/* Currently Playing Song */}
       {playingSong && (
@@ -54,13 +56,11 @@ export default function HomePage() {
               alt={song.snippet.title}
               className="w-full h-27 object-cover rounded-lg mb-4"
             />
-
-            {/* Song Title */}
+            //song tittle
             <h3 className="text-lg text-white text-center truncate">
               {song.snippet.title}
             </h3>
-
-            {/* Play Button */}
+            //play button
             <button
               className={`bg-blue-500 text-white px-4 py-2 rounded-md mt-2 w-full ${
                 playingSong && playingSong.id === song.id ? "bg-green-500" : ""
