@@ -6,7 +6,7 @@ export default function HomePage() {
 
   useEffect(() => {
     const fetchTrendingSongs = async () => {
-      const apiKey = "#AIzaSyAD6vG8VC8ztPCGnO6Ows29FyR6uQ_ysBc";
+      const apiKey = "#";
       const regionCode = "IN";
       const url = `https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics&chart=mostPopular&regionCode=${regionCode}&videoCategoryId=10&maxResults=15&key=${apiKey}`;
 
