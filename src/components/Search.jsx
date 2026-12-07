@@ -26,7 +26,7 @@ export default function SearchPage() {
   };
 
   const handleSearch = async () => {
-    const API_KEY = "@AIzaSyAD6vG8VC8ztPCGnO6Ows29FyR6uQ_ysBc"; 
+    const API_KEY = ""; 
 
     let searchQuery = query.trim().toLowerCase();
 
